@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Para centralizar os colunistas horizontalmente */
+    text-align: center;
+    flex-grow: 1;
+
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    z-index: 300;
+    font-family: "Anton", serif;
+    font-weight: 800;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 65px;
+}
+
+.artigo-completo{
+    margin-top: 180px;
+    text-align: left;
+    margin-left: 200px;
+    
+}
+.artigo-completo h1{
+    font-size: 40px;
+    
+    
+}
+.artigo-completo h2{
+    font-size: 25px;
+    color: #666;
+    
+}
+.artigo-completo h3{
+    font-size: 15px;
+    color: #999;
+    
+
+}
+.artigo-completo h4{
+    font-size: 15px;
+    color: #999;
+    
+
+}
+.artigo-completo p{
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 1.6;
+    text-align: justify;
+    margin-right: 450px;
+    
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 60px 20px;
+    margin-top: 80px;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    gap: 20px;              
+    max-width: 1200px;
+    margin: 0 auto;        
+}
+
+.footer-logo {
+    font-family: "Anton", serif;
+    font-size: 30px;
+    letter-spacing: -1px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px; 
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #fff; 
+}
+
+.copyright {
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+}
